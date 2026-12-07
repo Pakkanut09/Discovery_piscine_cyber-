@@ -1,0 +1,17 @@
+admin
+login
+index.php
+config.php
+robots.txt
+backup
+uploads
+images
+css
+js
+api
+test
+old
+dev
+server-status
+.htaccess
+.htpasswd
