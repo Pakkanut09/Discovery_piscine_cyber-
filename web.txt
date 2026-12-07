@@ -1,0 +1,6 @@
+https://www.openwall.com/john/
+https://hashcat.net/hashcat/
+https://dencode.com/
+https://hashes.com/en/decrypt/hash
+https://osintframework.com/
+https://cyberchef.org/
